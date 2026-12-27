@@ -9,7 +9,7 @@
   boot.loader.efi.canTouchEfiVariables = true;
   boot.loader.limine = {
     enable = true;
-    secureBoot.enable = true;
+    # secureBoot.enable = true;
     resolution = "1920x1200x32";
 
     style = {
