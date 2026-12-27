@@ -13,7 +13,7 @@
     resolution = "1920x1200x32";
 
     style = {
-      wallpapers = [ ./wallpapers/bootloader.png ];
+      wallpapers = [ ./bootloader.png ];
       wallpaperStyle = "stretched";
       graphicalTerminal.font.scale = "1x1";
 
